@@ -14,22 +14,26 @@ export function updatepopup() {
 }
 
 
-// error function
-export function showError(message) {
-    const error = document.querySelector("#error-msg");
 
-    error.innerText = message;
-    error.classList.remove("hidden");
+export function showsuccess(message) {
+    const success = document.querySelector("#success-msg");
+    const text = document.querySelector("#success-text");
+
+    text.innerText = message;
+    success.classList.remove("hidden");
 
     setTimeout(() => {
-        error.classList.add("hidden");
+        success.classList.add("hidden");
     }, 4000);
 }
-// seccess message
-export function showsuccess(message) {
-    const error = document.querySelector("#success-msg");
-    console.log("hello")
-    error.innerText = message;
+
+
+
+export function showError(message) {
+    const error = document.querySelector("#error-msg");
+    const text = document.querySelector("#error-text");
+
+    text.innerText = message;
     error.classList.remove("hidden");
 
     setTimeout(() => {
